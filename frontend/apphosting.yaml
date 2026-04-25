@@ -1,0 +1,3 @@
+env:
+  - variable: NEXT_PUBLIC_API_URL
+    value: https://fortyai-legal-backend-qzam2ywnqa-el.a.run.app

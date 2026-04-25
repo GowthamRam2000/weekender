@@ -1,0 +1,125 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+*.egg-info/
+*.egg
+dist/
+build/
+*.whl
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Next.js
+.next/
+out/
+
+# Environment variables & secrets
+.env
+.env.local
+.env.*.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.key
+*.pem
+*.p12
+*.jks
+*.keystore
+credentials.json
+serviceAccountKey.json
+*-service-account.json
+*-firebase-adminsdk-*.json
+secrets/
+secrets.json
+config.json
+
+# Firebase
+firebase.json
+.firebaserc
+
+# AI tool caches
+.claude/
+.agents/
+.qwen/
+skills-lock.json
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+*.sublime-*
+
+# OS
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Temp & PID files
+tmp/
+temp/
+*.tmp
+*.pid
+*.bak
+
+# Test artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+coverage.xml
+junit.xml
+
+# Python build/test
+.pytest_cache/
+.tox/
+.nox/
+dist/
+eggs/
+*.egg-info/
+
+# Lockfiles at root (managed in subdirs)
+/package-lock.json
+/yarn.lock
+/pnpm-lock.yaml
+/requirements.txt
+/uv.lock
+
+# OS & Editor
+*.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.Spotlight-V100
+.Trashes
+
+# Generated/test documents
+test_documents/
+uploaded_docs/
+generated_pdfs/
+output/
+
+# Database dumps
+*.sql
+*.db
+*.sqlite

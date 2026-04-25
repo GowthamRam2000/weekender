@@ -1,0 +1,52 @@
+{
+  "nav": {
+    "dashboard": "Dashboard",
+    "studio": "Agent Studio",
+    "observability": "Observability",
+    "login": "Login",
+    "logout": "Logout"
+  },
+  "hero": {
+    "title": "AI Legal Team",
+    "subtitle": "Autonomous contract analysis, risk detection & redline generation — tuned for Indian law",
+    "upload_cta": "Upload Contract",
+    "supported_formats": "PDF, DOCX, TXT up to 50MB",
+    "languages": "English, Hindi, Tamil, Telugu, Bengali"
+  },
+  "upload": {
+    "dropzone_title": "Drop your contract here",
+    "dropzone_subtitle": "or click to browse",
+    "analyzing": "Analyzing with specialist agents...",
+    "completed": "Analysis complete! Download your redlined PDF."
+  },
+  "agents": {
+    "general_counsel": "General Counsel",
+    "corporate": "Corporate",
+    "ip": "IP",
+    "compliance": "Compliance"
+  },
+  "disclaimer": "This is not legal advice. Consult a licensed attorney.",
+  "risk": {
+    "critical": "Critical",
+    "high": "High",
+    "medium": "Medium",
+    "low": "Low"
+  },
+  "document_types": {
+    "auto": "Auto-detect",
+    "employment": "Employment Contract",
+    "rent_agreement": "Rent / Lease Agreement",
+    "vendor": "Vendor / Service Agreement",
+    "nda": "NDA / Confidentiality",
+    "mnda": "Mutual NDA",
+    "sale_deed": "Sale Deed",
+    "power_of_attorney": "Power of Attorney",
+    "partnership": "Partnership Deed",
+    "mou": "MOU / LOI",
+    "saas": "SaaS / Software Agreement",
+    "ip_assignment": "IP Assignment",
+    "franchise": "Franchise Agreement",
+    "loan": "Loan / Financing Agreement",
+    "construction": "Construction Contract"
+  }
+}
